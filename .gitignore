@@ -1,0 +1,15 @@
+build/
+dist/
+target/
+out/
+.gradle/
+*.jar
+*.class
+logs/
+*.log
+__pycache__/
+*.pyc
+_bak-*/
+*.bak-*
+.env
+.env.*

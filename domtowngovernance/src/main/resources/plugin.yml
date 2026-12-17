@@ -1,0 +1,16 @@
+name: DomTownGovernance
+version: 1.0.0
+main: net.domcraft.towngovernance.DomTownGovernancePlugin
+api-version: '1.21'
+depend: [Towny]
+softdepend: [TownyGUI, SiegeWar, DomTownNavigation]
+commands:
+  domtowngui:
+    description: 町と現在の区画の権限・役職・追加制限
+    permission: domtowngovernance.use
+permissions:
+  domtowngovernance.use:
+    default: true
+  domtowngovernance.bypass:
+    description: 明示的に付与された場合だけ町の追加制限を免除
+    default: false

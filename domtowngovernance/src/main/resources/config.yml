@@ -1,0 +1,6 @@
+townygui-integration: true
+# TownyGUI 0.1.1 MAIN (45 slots). DomTownNavigation uses MAIN 33 and TOWN 30.
+main-governance-slot: 29
+# Remains OFF until the parent records vehicle/TP/jail/war runtime acceptance.
+# Policy values also default OFF. A town mayor cannot override this global gate.
+entry-enable-after-runtime-verification: false
